@@ -1,0 +1,2 @@
+
+https://flashgeniuscard.vercel.app/
